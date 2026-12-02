@@ -1,0 +1,280 @@
+*{
+    margin: 0; /* reset default margin */
+    padding: 0; /* reset default padding */
+
+}
+
+a{
+    text-decoration: none; /* remove the underline from the links */
+    
+}
+
+body{
+    background-color: #212E40; 
+    /*background color for the all page*/
+}
+
+header{
+    display: flex;
+    align-items: center; /* aling conten in the center vertically  */
+    background-color: #0D0D0D; /* background color for the header */
+    justify-content: space-between; /* Separate the boxes so that each one is on one side */
+}
+
+.logo{ /* style for the container with the logo and the title */
+    display: flex;
+    align-items: center; /* aling conten in the center vertically  */
+    justify-content: space-between; /* separate the boxes so that each one is on one side  */
+}
+
+.loghed{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%; /* change the image to a circle */
+    padding: 10px; /* space around the image */
+}
+
+h1 {
+
+    color: #7A9FBF;
+    font-family: scary; /* font family for the title */
+    font-size: xx-large; /* font size for the title */
+    margin-left: 25px; /* space between the image and the title */
+}
+
+
+nav ul li a{
+    justify-content: center; /* center the text in the link */
+    
+}
+
+nav ul{
+    display: flex; /* display the list items in a row */
+    align-items: center; /* aling conten in the center vertically  */
+}
+
+nav > ul > li {
+    list-style: none; /* remove the circle from the list items */
+    margin: 25px; /* space between the list items */
+}
+
+nav a {
+    text-decoration: none; /* remove the underline from the links */
+    color: #7A9FBF;
+    font-size: large; /* font size large for the movile can see the links, if size is in px the mobile can't see them */
+}
+
+nav a:hover{
+    color: #C2E0F2;
+}
+
+/** start footer */
+footer{
+    display: flex;
+    align-items: center; /* aling conten in the center vertically  */
+    background-color: #0D0D0D; /* background color for the footer */
+    justify-content: space-between; /* Separate the boxes so that each one is on one side */
+}
+
+.textfooter{
+    color: #7A9FBF;
+    font-family: scary; /* font family for the title */
+    font-size: large; /* font size for the title */
+    margin-left: 25px; /* space between the image and the title */
+}
+
+.about_us{
+    display: flex;
+    align-items: start; /* aling conten in the center vertically  */
+    flex-direction: column;
+    margin-right: 25px; /* space between the image and the title */
+    color: #C2E0F2;
+    height: auto;
+    width: 35%;
+}
+
+.about_us1{
+    color:#7A9FBF;
+    font-weight: bold; /* font weight for the title */ 
+}
+
+
+/* start story page */
+
+
+
+
+.story{
+    display: flex;
+    flex-wrap: wrap; /* allow the content to wrap to the next line if it doesn't fit in one line */
+    justify-content: space-between; /* separate the boxes so that each one is on one side */
+    margin: 50px; /* space around the content */
+    gap: 25px; /* space between the boxes */
+    
+}
+
+.storyimg{
+    width: 275px; /* size of the image */
+    height: 450px; /* size of the image */
+    border-radius: 10px; /* round the corners of the image */
+    box-shadow: 0px 0px 10px #7A9FBF; /* shadow for the image */
+}
+
+.storyimg:hover{
+    box-shadow: 0px 0px 20px #C2E0F2; /* shadow for the image when hover */
+    transform: scale(1.1); /* increase the size of the image when hover */
+}
+
+
+/* star page of the review*/
+.main_revi{
+    display: flex;
+    flex-direction:column; /* display the content in a row */;
+    justify-content: center; /* aling conten in the center horizontally  */
+    margin: 50px; /* space around the content */
+    gap: 25px; /* space between the boxes */
+}
+
+.top_revi{
+    display: flex;
+    justify-content: space-between; /* space between the elements */
+    gap: 50px; /* space between the boxes */
+     
+}
+
+.img_revi{
+    width: 400px; /* size of the image */
+    height: 600px; /* size of the image */
+    border-radius: 10px; /* round the corners of the image */
+    box-shadow: 0px 0px 10px #7A9FBF; /* shadow for the image */
+}
+
+.title_revi{
+    color: #7A9FBF;
+    font-family: scary; /* font family for the title */
+    font-size: xx-large; /* font size for the title */
+}
+
+.title2_revi{
+    color: #7A9FBF;
+    font-family: scary; /* font family for the title */
+    font-size: large; /* font size for the title */
+    font-weight: bold; /* font weight for the title */
+}
+
+.title3_revi{
+    color: #7A9FBF;
+    font-family: scary; /* font family for the title */
+    font-size: large; /* font size for the title */
+    margin-top: 25px; /* space between the title and the summary */
+    font-weight: bold; /* font weight for the title */
+}
+
+
+.summary_revi2{
+    color: #C2E0F2;
+    font-family: scary; /* font family for the title */
+    font-size: large; /* font size for the title */
+    margin-top: 25px; /* space between the title and the summary */
+}
+
+
+/* start block of comments */
+
+.bot_revi{
+    display: flex; /* display the content in a row */;
+    flex-direction: column;
+    gap: 25px; /* space between the boxes */
+}
+
+.comment{
+    display: flex; /* display the content in a row */;
+    flex-direction: row;
+    color: #C2E0F2;
+    gap: 15px; /* space between the boxes */
+    background-color: #1a2532; /* background color for the comment */
+    border-radius: 10px; /* round the corners of the comment */
+}
+
+.user_review{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+    justify-content: center; /* aling conten in the center vertically  */
+}
+
+.username{
+    color: #7A9FBF;
+    font-weight: bold; /* font weight for the title */
+}
+
+.comment_text{
+    color: #C2E0F2; /* color for the comment text */
+}
+
+.userimg{
+    width: 75px; /* size of the image */
+    height: 75px; /* size of the image */
+    border-radius: 50%; /* change the image to a circle */
+    padding: 10px; /* space around the image */
+}
+
+/*start page of the list */
+
+.list{
+    display: flex;
+    flex-wrap: wrap; /* allow the content to wrap to the next line if it doesn't fit in one line */
+    justify-content: space-between; /* separate the boxes so that each one is on one side */
+    margin: 50px; /* space around the content */
+    gap: 25px; /* space between the boxes */
+    
+}
+
+.position{
+    display: flex;
+    flex-direction: row; /* display the content in a row */;
+    
+    align-items: center;
+    gap: 25px; /* space between the boxes */
+
+    animation: subir 2.5s;
+
+}
+
+@keyframes subir {
+  from { transform: translateY(300px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.imglist{
+    width: 200px; /* size of the image */
+    height: 275px; /* size of the image */
+    border-radius: 10px; /* round the corners of the image */
+    box-shadow: 0px 0px 10px #7A9FBF; /* shadow for the image */
+}
+
+.textlist{
+    display: flex;
+    flex-direction: row; /* display the content in a row */;
+    gap: 25px; /* space between the boxes */
+    height: 250px; /* size of the image */
+    width: 1200px; /* size of the image */
+    align-items: center; /* aling conten in the center vertically  */
+    color: #C2E0F2;
+    font-family: scary; /* font family for the title */
+    font-size: x-large; /* font size for the title */
+    margin-top: 25px; /* space between the title and the summary */
+    background-color: #1a2532; /* background color for the comment */
+    border-radius: 10px; /* round the corners of the comment */
+}
+.textlist a{
+    color: #C2E0F2;
+}
+
+.positionlist{
+    font-weight: bold; /* font weight for the title */
+    font-size: xx-large; /* font size for the title */
+    margin-left: 25px; /* space between the image and the title */
+}
+
